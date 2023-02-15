@@ -1,4 +1,10 @@
-Verify you committed everything you wanted. Then:
+Verify you committed everything you wanted.
+
+Switch to `changelog` branch, and update it based on the commit log.
+
+Merge the changes back to master.
+
+Then:
 
 ```
 export VERSION="1.0"
