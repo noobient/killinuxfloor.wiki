@@ -1,5 +1,7 @@
 Verify you committed everything you wanted.
 
+Close the relevant milestone.
+
 Switch to `changelog` branch, and update it based on the commit log.
 
 Merge the changes back to master.
