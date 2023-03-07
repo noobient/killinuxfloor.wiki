@@ -1,10 +1,21 @@
 Verify you committed everything you wanted.
 
-Close the relevant milestone.
+Close the relevant [milestone](https://github.com/noobient/killinuxfloor/milestones).
 
-Switch to `changelog` branch, and update it based on the commit log.
+Switch to `changelog` branch
 
-Merge the changes back to master.
+```
+git checkout changelog
+```
+
+Update it based on the commit log.
+
+Move the changes back to master.
+
+```
+git checkout master
+git merge changelog
+```
 
 Then:
 
